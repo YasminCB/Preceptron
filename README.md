@@ -25,12 +25,7 @@ O modelo é um **neurônio único** com ativação `tanh`, treinado por **gradie
 
 Pré-requisitos: **Python 3.8+** (sem dependências externas).
 
-```bash
-# 1) Clone o repositório
-git clone https://github.com/<seu-usuario>/<seu-repo>.git
-cd <seu-repo>
-
-# 2) Execute
+ Execute
 python preceptron.py
 
 Acurácia: 0.93
